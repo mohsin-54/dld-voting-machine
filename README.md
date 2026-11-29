@@ -46,7 +46,6 @@ Each candidate has an independent vote-count circuit; a comparator continuously 
 
 - `voting_machine.ms14` — the Multisim circuit file (requires **NI Multisim 14.x** or compatible to open and simulate)
 - `project.jpeg` — schematic screenshot
-- `DLD_OEL.pdf` — full lab report (objective, methodology, components, test cases, discussion, conclusion)
 
 ## Limitations / possible future enhancements
 
