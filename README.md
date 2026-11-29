@@ -89,7 +89,6 @@ The 74LS90s are **sequential** circuits — their output depends on the clock hi
 - `circuit-diagram.png` — full schematic, no votes cast
 - `test-case-*.png` — screenshots of the four simulated test cases
 - `demo.gif` — all four test cases cycled into one animated image
-- `DLD_OEL.pdf` — full lab report (objective, methodology, components, test cases, discussion, conclusion)
 
 ## Limitations / possible future enhancements
 
