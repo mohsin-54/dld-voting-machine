@@ -4,7 +4,7 @@ A two-candidate electronic voting machine designed and simulated in NI Multisim 
 
 Each candidate has an independent vote-count circuit; a comparator continuously checks both totals and lights up whichever candidate is ahead, or indicates a tie.
 
-![Circuit schematic](circuit.png)
+![Circuit schematic](project.jpeg)
 
 ## How it works
 
@@ -45,7 +45,7 @@ Each candidate has an independent vote-count circuit; a comparator continuously 
 ## Files
 
 - `voting_machine.ms14` — the Multisim circuit file (requires **NI Multisim 14.x** or compatible to open and simulate)
-- `circuit.png` — schematic screenshot
+- `project.jpeg` — schematic screenshot
 - `DLD_OEL.pdf` — full lab report (objective, methodology, components, test cases, discussion, conclusion)
 
 ## Limitations / possible future enhancements
